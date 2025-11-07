@@ -1,0 +1,68 @@
+# .gitignore for steam-market-bigdata
+# Python bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+.venv/
+env/
+ENV/
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+# VS Code / IDE
+.vscode/
+.idea/
+*.sublime-workspace
+*.sublime-project
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Logs and databases
+logs/
+*.log
+*.sqlite3
+*.db
+
+# Data: ignore raw/processed outputs but keep sample data
+data/raw/
+data/processed/
+!data/sample_data.csv
+
+# Test / coverage / build artifacts
+.pytest_cache/
+.tox/
+htmlcov/
+.coverage
+coverage.xml
+
+# Mypy, pipenv
+.mypy_cache/
+Pipfile.lock
+
+# Env files (may contain secrets)
+.env
+.env.*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor temporary files
+*.swp
+*~
+
+# If your config.py contains secrets or API keys, add it to the gitignore.
+# Uncomment the line below only if you intentionally want to stop tracking it:
+# config.py
